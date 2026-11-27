@@ -3,6 +3,8 @@
 Página estática, **sin backend y sin almacenamiento**. Mide el ángulo de ascenso sobre una
 foto de la curva PPG y entrega **una línea de texto** que se pega en AppSheet.
 
+**Publicada en:** https://hemodinamiath-collab.github.io/plpp-medicion/
+
 No envía nada a ningún servidor: todo el cálculo ocurre en el navegador. La foto nunca sale
 del teléfono y no se guarda.
 
@@ -74,17 +76,20 @@ formato, hay que cambiar los dos y subir la versión.
 
 ---
 
-## 3. Publicar en GitHub Pages
+## 3. Publicación en GitHub Pages
 
-1. Subir el repositorio a GitHub.
+Ya está publicada. Para republicar tras un cambio: subir el archivo al repo y esperar el
+build (~1 minuto).
+
+Si otro equipo necesita publicarla de cero:
+
+1. Repositorio **público** con el contenido de esta carpeta en la raíz.
 2. **Settings → Pages → Source: Deploy from a branch**.
-3. Rama `main`, carpeta `/07_Presentacion/calculadora`.
+3. Rama `main`, carpeta `/ (root)`.
 4. La URL queda `https://<usuario>.github.io/<repo>/`.
 
-> La calculadora **no contiene datos de pacientes**. Si el repositorio del estudio es
-> privado y tu plan no incluye Pages para repos privados, publica solo esta carpeta en un
-> repositorio público aparte. Publicar el repositorio completo con `04_Analisis/` sería un
-> error: `.gitignore` ya excluye los datos, pero es mejor no depender de eso.
+> La calculadora **no contiene datos de pacientes**. No publicar el repositorio del estudio
+> completo: solo esta carpeta.
 
 En AppSheet, crear una acción sobre `Pacientes_PPG`:
 
