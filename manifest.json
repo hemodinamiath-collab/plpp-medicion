@@ -1,0 +1,19 @@
+{
+  "name": "PLPP-01 · medición del ángulo",
+  "short_name": "PLPP Medir",
+  "description": "Calculadora local del ángulo de ascenso PPG (A-B-C) para PLPP-01",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
