@@ -81,6 +81,14 @@ formato, hay que cambiar los dos y subir la versión.
 Ya está publicada. Para republicar tras un cambio: subir el archivo al repo y esperar el
 build (~1 minuto).
 
+> **Cómo publicar desde esta máquina (2026-12-03).** `git push` usa la credencial guardada
+> de la cuenta personal `electrofisiohigueras`, que **no tiene permiso de escritura** sobre
+> `hemodinamiath-collab/plpp-medicion` (GitHub responde 403). Opciones:
+> (a) subir los archivos por la **web de GitHub** con la cuenta `hemodinamiath-collab`
+> (Add file → Upload files → Commit changes), o
+> (b) dar permiso de escritura a la cuenta personal en *Settings → Collaborators*, o
+> configurar `git credential-manager` con la cuenta de la organización.
+
 Si otro equipo necesita publicarla de cero:
 
 1. Repositorio **público** con el contenido de esta carpeta en la raíz.
