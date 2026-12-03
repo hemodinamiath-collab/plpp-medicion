@@ -87,7 +87,8 @@
 
 <header>
   <h1>PLPP-01 · ángulo de ascenso</h1>
-  <p>Marca <b>A</b> (pie del pulso), <b>B</b> (flanco de ascenso) y <b>C</b> (pie del pulso siguiente).
+  <p>Marca <b>A</b> (pie del pulso), <b>B</b> (flanco de ascenso) y <b>C</b> (punto de referencia
+     <b>debajo del ápice</b>, en la línea base y a la derecha de B).
      El resultado es el ángulo en <b>A</b>. No guarda nada: solo mide y entrega un código.</p>
 </header>
 
@@ -406,7 +407,7 @@
     } else if (next === 'B') {
       el.textContent = 'Marca B sobre el flanco de ascenso, a la derecha de A.';
     } else {
-      el.textContent = 'Marca C en el pie del pulso siguiente, a la derecha de B.';
+      el.textContent = 'Marca C en la línea base, debajo del ápice y a la derecha de B.';
     }
   }
 

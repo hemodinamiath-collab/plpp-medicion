@@ -24,8 +24,8 @@ No requiere build, ni npm, ni CDN. Funciona abriendo `index.html` con doble clic
 1. Abrir la página. Si viene de AppSheet, el `id_estudio` ya está escrito (`?id=`).
 2. Importar la **misma foto** que se adjuntó en AppSheet (galería, cámara, arrastrar o
    `Ctrl+V`).
-3. Marcar **A** (pie del pulso), **B** (flanco de ascenso) y **C** (pie del pulso
-   siguiente). Se pueden arrastrar para corregir.
+3. Marcar **A** (pie del pulso), **B** (flanco de ascenso) y **C** (punto de referencia
+   **debajo del ápice**: en la línea base y a la derecha de B). Se pueden arrastrar para corregir.
 4. Revisar las advertencias: orden A→B→C, línea base horizontal, rango 5–175°, ID válido.
 5. **Copiar código** y pegarlo en la fila de `Mediciones` de AppSheet, campo `medicion_raw`.
 
